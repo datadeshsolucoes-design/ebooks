@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Livraria Digital | DataDesh Soluções</title>
-    <meta name="description" content="E-books práticos sobre IA, Instagram, YouTube, TikTok Shop e cibersegurança. Conhecimento que transforma ideias em possibilidades." />
+    <meta name="description" content="E-books práticos sobre IA, Instagram, YouTube, TikTok Shop, cibersegurança e marketing de afiliados. Conhecimento que transforma ideias em possibilidades." />
     <meta property="og:title" content="Livraria Digital | DataDesh Soluções" />
-    <meta property="og:description" content="E-books práticos sobre IA, Instagram, YouTube, TikTok Shop e cibersegurança." />
+    <meta property="og:description" content="E-books práticos sobre IA, Instagram, YouTube, TikTok Shop, cibersegurança e marketing de afiliados." />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="https://raw.githubusercontent.com/datadeshsolucoes-design/Servicos-digitais/main/logo.jpeg" />
     
@@ -653,6 +653,32 @@
             transform: scale(1.03);
         }
 
+        /* Fallback de capa (quando a imagem falha) */
+        .cover-fallback {
+            aspect-ratio: 4/5;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 24px 20px;
+            color: var(--text);
+            position: relative;
+            overflow: hidden;
+            background: var(--cover-bg);
+            width: 100%;
+            height: 100%;
+        }
+        .cover-fallback .cf-title {
+            font-size: 1.15rem;
+            font-weight: 900;
+            line-height: 1.15;
+        }
+        .cover-fallback .cf-sub {
+            font-size: 0.7rem;
+            opacity: 0.85;
+            text-transform: uppercase;
+            color: var(--text-light);
+        }
+
         .ebook-info {
             padding: 16px;
             display: flex;
@@ -729,16 +755,13 @@
             margin-left: auto;
         }
 
-        /* ═══════════════════════════════════════════════════════
-           AÇÕES DO CARD — 2 botões: Comprar agora + Ver detalhes
-           ═══════════════════════════════════════════════════════ */
+        /* AÇÕES DO CARD */
         .ebook-actions {
             display: flex;
             gap: 6px;
             margin-top: 4px;
         }
 
-        /* Botão COMPRAR — destaque principal */
         .btn-buy-card {
             flex: 1;
             background: linear-gradient(135deg, var(--blackfriday), #991b1b);
@@ -776,7 +799,6 @@
             left: 100%;
         }
 
-        /* Botão VER DETALHES — secundário, mais discreto */
         .btn-details {
             background: var(--surface);
             color: var(--text);
@@ -802,7 +824,6 @@
             transform: translateY(-2px);
         }
 
-        /* Combo: botão comprar em roxo */
         .ebook-card.combo .btn-buy-card {
             background: linear-gradient(135deg, var(--combo), #6d28d9);
             box-shadow: 0 4px 16px rgba(139, 92, 246, 0.3);
@@ -1275,7 +1296,7 @@
                 <i class="fa-solid fa-book-open"></i> Livraria Digital DataDesh
             </div>
             <h1 class="reveal">Conhecimento que transforma <span class="highlight">ideias em possibilidades</span></h1>
-            <p class="reveal">Explore nossa biblioteca digital e encontre materiais práticos para aprender, evoluir e descobrir novas oportunidades. E-books sobre IA, Instagram, YouTube, TikTok Shop e cibersegurança.</p>
+            <p class="reveal">Explore nossa biblioteca digital e encontre materiais práticos para aprender, evoluir e descobrir novas oportunidades. E-books sobre IA, Instagram, YouTube, TikTok Shop, cibersegurança e marketing de afiliados.</p>
             <div class="hero-actions reveal">
                 <a href="#catalogo" class="btn btn-primary btn-glow"><i class="fa-solid fa-book"></i> Explorar E-books</a>
                 <a href="https://wa.me/5531984987116" class="btn btn-secondary" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Tirar dúvidas</a>
@@ -1334,7 +1355,7 @@
             <div class="footer-top">
                 <div class="footer-brand">
                     <h4>DataDesh Soluções</h4>
-                    <p>Soluções digitais personalizadas para pequenos negócios. Livraria digital com e-books práticos sobre IA, Instagram, YouTube, TikTok Shop e cibersegurança.</p>
+                    <p>Soluções digitais personalizadas para pequenos negócios. Livraria digital com e-books práticos sobre IA, Instagram, YouTube, TikTok Shop, cibersegurança e marketing de afiliados.</p>
                     <p style="font-size: 0.8rem; color: var(--text-light); margin-top: 8px;">
                         <strong>CNPJ:</strong> 66.884.261/0001-20
                     </p>
@@ -1705,6 +1726,30 @@
                 link: "https://pay.kiwify.com.br/SJnraEB"
             },
             {
+                // ✅ NOVO E-BOOK: MARKETING DE AFILIADOS
+                id: 16,
+                titulo: "Marketing de Afiliados — Guia Prático",
+                categoria: "Marketing Digital",
+                categorias: ["Marketing Digital"],
+                preco: 14.98,
+                precoOld: 34.90,
+                descCurta: "Guia prático para escolher ofertas, criar conteúdo útil e medir resultados. Estratégia, transparência e prática — sem promessa de renda garantida.",
+                descLonga: "Guia prático e responsável para quem está começando ou quer revisar uma operação de marketing de afiliados. Reúne fundamentos, procedimentos de trabalho, modelos de planejamento e referências públicas, cobrindo: como funciona a afiliação, escolha de público e oferta, construção de presença confiável, criação de conteúdo útil, canais e rotinas, links e rastreamento, métricas sem confundir estimativa com dinheiro, divulgação comercial com responsabilidade, testes pequenos e plano de 30 dias. Material educacional, com transparência editorial e sem promessa de renda garantida.",
+                beneficios: [
+                    "Como funciona a afiliação e a atribuição de comissão",
+                    "Seleção de público, oferta e conteúdo útil",
+                    "Rotina semanal e plano de 30 dias",
+                    "Métricas sem confundir estimativa com dinheiro",
+                    "Divulgação comercial transparente e responsável"
+                ],
+                icone: "fa-solid fa-handshake",
+                capa: "ferramentas",
+                imagem: "https://raw.githubusercontent.com/datadeshsolucoes-design/ebooks/main/capa%20marketing%20de%20afiliados.png",
+                subtitulo: "Guia prático · Edição Brasil",
+                destaque: false,
+                link: "https://pay.kiwify.com.br/2SbJsaH"
+            },
+            {
                 id: 100,
                 titulo: "Combo Destaque",
                 categoria: "Destaque",
@@ -1856,7 +1901,8 @@
             { key: "Instagram", label: "Instagram", icon: "fa-brands fa-instagram", subtitle: "Transforme seu perfil em máquina de vendas" },
             { key: "YouTube", label: "YouTube", icon: "fa-brands fa-youtube", subtitle: "Cresça e monetize com vídeos" },
             { key: "TikTok Shop", label: "TikTok Shop", icon: "fa-brands fa-tiktok", subtitle: "Do cadastro à monetização" },
-            { key: "Cibersegurança", label: "Cibersegurança", icon: "fa-solid fa-shield-halved", subtitle: "Proteja seu celular e sua família" }
+            { key: "Cibersegurança", label: "Cibersegurança", icon: "fa-solid fa-shield-halved", subtitle: "Proteja seu celular e sua família" },
+            { key: "Marketing Digital", label: "Marketing Digital", icon: "fa-solid fa-handshake", subtitle: "Afiliados, ofertas e conteúdo útil" }
         ];
 
         const ORDEM_SECOES = [
@@ -1865,7 +1911,8 @@
             "Instagram",
             "YouTube",
             "TikTok Shop",
-            "Cibersegurança"
+            "Cibersegurança",
+            "Marketing Digital"
         ];
 
         // ============================================================
@@ -1884,6 +1931,31 @@
         function getCategoriaMeta(key) {
             return CATEGORIAS.find(c => c.key === key) || { icon: "fa-solid fa-tag", subtitle: "" };
         }
+
+        // Escapa HTML para evitar injeção nos fallbacks
+        function escapeHTML(str) {
+            return String(str)
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#39;");
+        }
+
+        // Fallback visual da capa (usado no onerror da <img>)
+        function renderCapaFallback(imgEl, titulo, subtitulo) {
+            const parent = imgEl.parentNode;
+            if (!parent) return;
+            const sub = subtitulo || "";
+            parent.innerHTML = `
+                <div class="cover-fallback">
+                    <div class="cf-title">${escapeHTML(titulo)}</div>
+                    <div class="cf-sub">${escapeHTML(sub)}</div>
+                </div>
+            `;
+        }
+        // Expõe globalmente para uso no atributo onerror inline
+        window.renderCapaFallback = renderCapaFallback;
 
         // ============================================================
         // RENDERIZAR CHIPS
@@ -1905,7 +1977,7 @@
         }
 
         // ============================================================
-        // RENDERIZAR CARD INDIVIDUAL — COM 2 BOTÕES
+        // RENDERIZAR CARD INDIVIDUAL
         // ============================================================
         function renderizarCardHTML(eb) {
             let cardClasses = "ebook-card";
@@ -1921,10 +1993,16 @@
                 ? `<span class="combo-economy">💰 Economize R$ ${economia}</span>`
                 : "";
 
+            // Subtítulo seguro (escapado) para fallback
+            const subFallback = eb.isCombo
+                ? `${eb.comboItens.length} e-books em 1`
+                : (eb.subtitulo || "");
+
+            const onerrorSafe = `renderCapaFallback(this, ${JSON.stringify(eb.titulo)}, ${JSON.stringify(subFallback)})`;
+
             const capaHTML = `<div class="${eb.isCombo ? 'ebook-cover-combo-img' : 'ebook-cover-img'}">
                 <span class="bf-card-badge"><i class="fa-solid fa-fire"></i> Black Friday</span>
-                <img src="${eb.imagem}" alt="Capa do ${eb.titulo}" loading="lazy" 
-                     onerror="this.style.display='none'; this.parentNode.innerHTML='<div style=\\'aspect-ratio:4/5;display:flex;flex-direction:column;justify-content:space-between;padding:24px 20px;color:var(--text);position:relative;overflow:hidden;background:var(--cover-bg);\\'><div style=\\'font-size:1.15rem;font-weight:900;line-height:1.15;\\'>${eb.titulo}</div><div style=\\'font-size:0.7rem;opacity:0.85;text-transform:uppercase;color:var(--text-light);\\'>${eb.isCombo ? eb.comboItens.length + ' e-books em 1' : (eb.subtitulo || '')}</div></div>';">
+                <img src="${eb.imagem}" alt="Capa do ${escapeHTML(eb.titulo)}" loading="lazy" onerror="${escapeHTML(onerrorSafe)}">
             </div>`;
 
             return `
@@ -2079,8 +2157,10 @@
                 .map(b => `<li><i class="fa-solid fa-check"></i> ${b}</li>`)
                 .join("");
 
+            const onerrorSafeModal = `renderCapaFallback(this, ${JSON.stringify(eb.titulo)}, ${JSON.stringify(eb.subtitulo || "")})`;
+
             const capaHTML = `<div class="modal-cover">
-                <img src="${eb.imagem}" alt="Capa do ${eb.titulo}">
+                <img src="${eb.imagem}" alt="Capa do ${escapeHTML(eb.titulo)}" onerror="${escapeHTML(onerrorSafeModal)}">
             </div>`;
 
             const comboListHTML = eb.isCombo && eb.comboItens
@@ -2302,13 +2382,13 @@
         renderizarCards();
 
         // ============================================================
-        // JSON-LD — SEO
+        // JSON-LD — SEO (CORRIGIDO: serializa jsonLd, não scriptLd)
         // ============================================================
         const jsonLd = {
             "@context": "https://schema.org",
             "@type": "ItemList",
             "name": "Livraria Digital DataDesh",
-            "description": "E-books práticos sobre IA, Instagram, YouTube, TikTok Shop e cibersegurança.",
+            "description": "E-books práticos sobre IA, Instagram, YouTube, TikTok Shop, cibersegurança e marketing de afiliados.",
             "itemListElement": ebooks.map((eb, idx) => ({
                 "@type": "ListItem",
                 "position": idx + 1,
@@ -2330,7 +2410,7 @@
         };
         const scriptLd = document.createElement('script');
         scriptLd.type = 'application/ld+json';
-        scriptLd.textContent = JSON.stringify(scriptLd, null, 2);
+        scriptLd.textContent = JSON.stringify(jsonLd, null, 2); // ✅ CORRIGIDO
         document.head.appendChild(scriptLd);
     </script>
 
